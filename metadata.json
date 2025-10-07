@@ -1,0 +1,5 @@
+{
+  "name": "Matlet Shuttle Service Far Cal",
+  "description": "An application for a transport and shuttling company to calculate trip distances and provide accurate pricing based on a per-kilometer rate.",
+  "requestFramePermissions": []
+}
